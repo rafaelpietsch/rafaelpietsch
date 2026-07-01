@@ -1,63 +1,74 @@
-# Hi, I'm Rafael Pietsch 👋
+<div align="center">
 
-### Software Engineer | Embedded Systems | CI/CD & Automation
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:7B2FF7&height=180&section=header&text=Rafael%20Pietsch&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Embedded%20Systems%20%7C%20CI%2FCD%20%26%20Automation&descSize=16&descAlignY=58)
 
-Software Engineer with a foundation in **Electrical Engineering**, specializing in **CI/CD, automation, and embedded systems**. I turn manual, repetitive engineering processes into reliable automated pipelines — and I'm currently expanding into **Data Science & AI** through an MBA at USP-ESALQ.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Software+Engineer;Embedded+Systems+Developer;CI%2FCD+%26+Automation+Enthusiast;Learning+Data+Science+%26+AI)](https://git.io/typing-svg)
 
-📍 Foz do Iguaçu, Brazil
+![Profile Views](https://komarev.com/ghpvc/?username=rafaelpietsch&color=blueviolet&style=for-the-badge&label=Profile+Views)
+
+🇺🇸 **English**  |  [🇧🇷 Português](README-pt.md)
+
+</div>
 
 ---
 
-### 🚀 What I'm working on
+## 🧑‍💻 About Me
+
+Software Engineer with a foundation in **Electrical Engineering**, specializing in **CI/CD, automation, and embedded systems**. I turn manual, repetitive engineering processes into reliable automated pipelines — and I'm currently expanding into **Data Science & AI** through an MBA at USP-ESALQ.
 
 - 🚗 Building **CI/CD pipelines for automotive systems** at KPIT Technologies
 - 🎓 Studying **Data Science, AI & Analytics** (MBA, USP-ESALQ)
 - 🐍 Deepening Python for data analysis and ML foundations
+- 📍 Based in Foz do Iguaçu, Brazil
 
-### 💡 Highlights
+## 💡 Highlights
 
 - ⚙️ Architected an automation & CI/CD pipeline that **increased integration efficiency by 200%** — cutting release workload from 3 days to 1
 - 🔬 Contributor to **3 patent applications** during embedded R&D at ZF Friedrichshafen (Germany)
 - 🌞 Co-founded an engineering firm and delivered **30+ solar energy projects** end to end
 - 🏎️ Led electrical & embedded electronics for a **Formula SAE** team
 
----
+## 🛠️ Tech Stack
 
-### 🛠️ Tech Stack
+<div align="center">
 
-**Languages**
+**Languages & Development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-
-**DevOps & Automation**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![TeamCity](https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![My Skills](https://skillicons.dev/icons?i=python,c,cpp,js,matlab,mysql,git,githubactions,vscode,linux&theme=dark)
 
 **Engineering & Design Tools**
 
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
 ![Proteus](https://img.shields.io/badge/Proteus-1E5AA8?style=for-the-badge&logo=proteus&logoColor=white)
 ![Eagle](https://img.shields.io/badge/Eagle-FF6C2C?style=for-the-badge&logo=autodesk&logoColor=white)
+![TeamCity](https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white)
 
----
+</div>
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true" alt="Rafael's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="Rafael's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 
-### 📫 Let's connect
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rafaelpietsch&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=rafaelpietsch&theme=tokyonight&no-frame=true&column=7&margin-w=8)
+
+</div>
+
+## 📫 Let's Connect
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelpietsch/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelpietschp@gmail.com)
+
+</div>
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:2E9EF7&height=120&section=footer)
+
+</div>
