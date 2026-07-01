@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:7B2FF7&height=180&section=header&text=Rafael%20Pietsch&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Embedded%20Systems%20%7C%20CI%2FCD%20%26%20Automation&descSize=16&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:7B2FF7&height=180&section=header&text=Rafael%20Pietsch&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Embedded%20Systems%20%7C%20CI%2FCD%20and%20Automation&descSize=16&descAlignY=58)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Software+Engineer;Embedded+Systems+Developer;CI%2FCD+%26+Automation+Enthusiast;Learning+Data+Science+%26+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Software+Engineer;Embedded+Systems+Developer;CI%2FCD+and+Automation;Learning+Data+Science+and+AI)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rafaelpietsch&color=blueviolet&style=for-the-badge&label=Profile+Views)
 
@@ -47,14 +47,16 @@ Software Engineer with a foundation in **Electrical Engineering**, specializing 
 
 ## 📊 GitHub Stats
 
+<!-- Using github-stats-extended: an actively maintained, drop-in fork of
+     github-readme-stats, less rate-limited than the original demo instance.
+     For full independence you can self-host it (docs: stats-organization/github-stats-extended). -->
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="Rafael's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="Rafael's GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafaelpietsch&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=rafaelpietsch&theme=tokyonight&no-frame=true&column=7&margin-w=8)
 
 </div>
 

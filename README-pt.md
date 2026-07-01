@@ -1,8 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:7B2FF7&height=180&section=header&text=Rafael%20Pietsch&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Sistemas%20Embarcados%20%7C%20CI%2FCD%20%26%20Automa%C3%A7%C3%A3o&descSize=16&descAlignY=58)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:7B2FF7&height=180&section=header&text=Rafael%20Pietsch&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Sistemas%20Embarcados%20%7C%20CI%2FCD%20e%20Automa%C3%A7%C3%A3o&descSize=16&descAlignY=58)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Engenheiro+de+Software;Desenvolvedor+de+Sistemas+Embarcados;Especialista+em+CI%2FCD+%26+Automa%C3%A7%C3%A3o;Estudando+Ci%C3%AAncia+de+Dados+%26+IA)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Engenheiro+de+Software;Desenvolvedor+de+Sistemas+Embarcados;Especialista+em+CI%2FCD+e+Automa%C3%A7%C3%A3o;Estudando+Ci%C3%AAncia+de+Dados+e+IA)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rafaelpietsch&color=blueviolet&style=for-the-badge&label=Visualiza%C3%A7%C3%B5es)
 
@@ -47,14 +47,16 @@ Engenheiro de Software com base em **Engenharia Elétrica**, especializado em **
 
 ## 📊 Estatísticas do GitHub
 
+<!-- Usando github-stats-extended: um fork ativo e compatível do github-readme-stats,
+     com menos rate limit que a instância demo original.
+     Para independência total, dá para auto-hospedar (docs: stats-organization/github-stats-extended). -->
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Rafael" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=rafaelpietsch&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&locale=pt-br&cache_seconds=86400" alt="Estatísticas do GitHub de Rafael" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rafaelpietsch&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br&cache_seconds=86400" alt="Linguagens mais usadas" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafaelpietsch&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=rafaelpietsch&theme=tokyonight&no-frame=true&column=7&margin-w=8)
 
 </div>
 
